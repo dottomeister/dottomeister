@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  I'm a Software Engineer, part-time game developer, and tech-enthusiast currently based in Madrid, Spain. Here you will find my personal coding projects that range from videogames to personal websites.<br/>
+  I'm a Software Engineer, game developer, and tech-enthusiast currently based in Madrid, Spain. Here you will find my personal coding projects that range from videogames to personal websites.<br/>
 </p>
 
 <p align="center"> <img src="https://skillicons.dev/icons?i=c,cpp,cs,unreal,git,github,unreal,unity,html,css,js&perline=6"/></p>
